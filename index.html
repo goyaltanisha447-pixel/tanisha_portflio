@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanisha Goyal | Full Stack Developer & AI Agent Builder Portfolio</title>
+    <meta name="description" content="Portfolio of Tanisha Goyal, a 2nd-year CSE student specializing in MERN Stack, Python, AI Agents, and Chatbot development. Discover projects like Tiny Scholars School Portal and HireIQ.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas for AI Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header id="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                Tanisha Goyal
+            </a>
+            
+            <nav class="navbar" id="main-navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://www.linkedin.com/in/tanisha-goyal-0758b034a" target="_blank" class="btn btn-secondary nav-btn" id="linkedin-nav-btn">
+                    <i class="fab fa-linkedin-in"></i> LinkedIn
+                </a>
+                <a href="#chatbot-section" class="btn btn-primary nav-btn" id="chat-nav-btn">
+                    <i class="fas fa-robot"></i> Ask AI
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-navigation">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="https://www.linkedin.com/in/tanisha-goyal-0758b034a" target="_blank" class="mobile-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/goyaltanisha447-pixel" target="_blank" class="mobile-link"><i class="fab fa-github"></i> GitHub</a>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-glow-1"></div>
+            <div class="hero-glow-2"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tagline">Welcome to the future of web & AI</span>
+                    <h1 class="hero-title" id="main-title">
+                        Hi, I'm <span class="gradient-text">Tanisha Goyal</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I am a <span id="typed-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        A 2nd-year Computer Science student blending modern **MERN stack development** with **Python intelligence** to design responsive web portals, custom AI agents, and RAG pipelines.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-lg" id="explore-projects-btn">
+                            <i class="fas fa-code"></i> View Projects
+                        </a>
+                        <a href="https://github.com/goyaltanisha447-pixel" target="_blank" class="btn btn-secondary btn-lg" id="github-hero-btn">
+                            <i class="fab fa-github"></i> GitHub Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="cube-container">
+                        <div class="tech-cube">
+                            <div class="cube-face front"><i class="fab fa-react"></i></div>
+                            <div class="cube-face back"><i class="fab fa-python"></i></div>
+                            <div class="cube-face right"><i class="fab fa-node-js"></i></div>
+                            <div class="cube-face left"><i class="fab fa-js-square"></i></div>
+                            <div class="cube-face top"><i class="fas fa-database"></i></div>
+                            <div class="cube-face bottom"><i class="fas fa-brain"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="about-content">
+                    <!-- Left profile card -->
+                    <div class="about-card-wrapper">
+                        <div class="about-profile-card">
+                            <div class="profile-card-glow"></div>
+                            <div class="profile-header">
+                                <div class="profile-avatar">
+                                    <i class="fas fa-user-astronaut"></i>
+                                </div>
+                                <h3>Tanisha Goyal</h3>
+                                <p>CSE Undergrad & AI Builder</p>
+                            </div>
+                            <div class="profile-details">
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fas fa-graduation-cap"></i> Education</span>
+                                    <span class="detail-value">B.Tech in CSE (2nd Year)</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fas fa-map-marker-alt"></i> Location</span>
+                                    <span class="detail-value">Hyderabad, India</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fas fa-laptop-code"></i> Focus</span>
+                                    <span class="detail-value">Web Dev & AI Agents</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label"><i class="fas fa-envelope"></i> Email</span>
+                                    <span class="detail-value text-copyable" id="email-text" title="Click to copy">goyaltanisha447@gmail.com <i class="far fa-copy"></i></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right description -->
+                    <div class="about-text-content">
+                        <h3>Bridging Backend Power & Intelligent Frontend Interfaces</h3>
+                        <p class="about-para">
+                            I am a highly motivated Computer Science & Engineering student. Having mastered the MERN stack early in my academic career, I expanded my horizons into backend scripting and AI. I specialize in building custom conversational assistants, AI pipelines, and interactive interfaces.
+                        </p>
+                        <p class="about-para">
+                            Whether creating highly animated frontends (using GSAP and React) or writing Python algorithms (like Map Decluttering and RAG FAISS chains), I focus on clean architecture, performance, and outstanding user experiences.
+                        </p>
+                        
+                        <div class="about-pillars">
+                            <div class="pillar-card">
+                                <div class="pillar-icon"><i class="fas fa-layer-group"></i></div>
+                                <h4>Full-Stack Mastery</h4>
+                                <p>Building responsive frontends and secure backends using React, Express, Node.js, and MongoDB.</p>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-icon"><i class="fas fa-brain"></i></div>
+                                <h4>AI Agent Design</h4>
+                                <p>Implementing Retrieval-Augmented Generation (RAG) models, vector search indexing, and custom AI chatbots.</p>
+                            </div>
+                            <div class="pillar-card">
+                                <div class="pillar-icon"><i class="fas fa-microchip"></i></div>
+                                <h4>Algorithmic Logic</h4>
+                                <p>Writing optimized Python and C++ algorithms for spatial sorting, detection, and hardware integrations.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Arsenal</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend Skills -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fas fa-desktop"></i>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-html5 text-orange"></i> HTML5</span>
+                            <span class="skill-tag"><i class="fab fa-css3-alt text-blue"></i> CSS3</span>
+                            <span class="skill-tag"><i class="fab fa-js text-yellow"></i> JavaScript</span>
+                            <span class="skill-tag"><i class="fab fa-react text-cyan"></i> React.js</span>
+                            <span class="skill-tag"><i class="fab fa-react text-cyan"></i> Next.js</span>
+                            <span class="skill-tag"><i class="fas fa-wind text-teal"></i> TailwindCSS</span>
+                            <span class="skill-tag"><i class="fas fa-running text-pink"></i> GSAP Animations</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skills -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fas fa-server"></i>
+                            <h3>Backend & Databases</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-node-js text-green"></i> Node.js</span>
+                            <span class="skill-tag"><i class="fas fa-code text-grey"></i> Express.js</span>
+                            <span class="skill-tag"><i class="fab fa-python text-blue-yellow"></i> Python</span>
+                            <span class="skill-tag"><i class="fas fa-database text-green"></i> MongoDB</span>
+                            <span class="skill-tag"><i class="fas fa-file-code text-red"></i> SQL / Postgres</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Chatbot Skills -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fas fa-robot"></i>
+                            <h3>AI, NLP & Chatbots</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fas fa-network-wired text-purple"></i> RAG Pipelines</span>
+                            <span class="skill-tag"><i class="fas fa-search-location text-indigo"></i> FAISS Vector Search</span>
+                            <span class="skill-tag"><i class="fas fa-comments text-violet"></i> Custom AI Chatbots</span>
+                            <span class="skill-tag"><i class="fas fa-microphone text-orange"></i> Web Speech API</span>
+                            <span class="skill-tag"><i class="fas fa-brain text-pink"></i> Sentence Transformers</span>
+                        </div>
+                    </div>
+
+                    <!-- Tooling Skills -->
+                    <div class="skill-category-card">
+                        <div class="category-header">
+                            <i class="fas fa-tools"></i>
+                            <h3>Tools & Concepts</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fab fa-git-alt text-orange"></i> Git</span>
+                            <span class="skill-tag"><i class="fab fa-github text-white"></i> GitHub</span>
+                            <span class="skill-tag"><i class="fas fa-laptop-code text-blue"></i> VS Code</span>
+                            <span class="skill-tag"><i class="fas fa-paper-plane text-orange"></i> Postman</span>
+                            <span class="skill-tag"><i class="fas fa-project-diagram text-teal"></i> OOP / DSA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Creative Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="project-filters" id="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="web">MERN Stack / Web</button>
+                    <button class="filter-btn" data-filter="ai">AI & Chatbots</button>
+                    <button class="filter-btn" data-filter="systems">Python & Systems</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project Cards will be loaded dynamically via script.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Developer Terminal Sandbox -->
+        <section id="terminal-section" class="terminal-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Algorithmic Sandbox</span>
+                    <h2 class="section-title">Developer CLI Terminal</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <p class="terminal-section-desc">
+                    Execute simulated Python and hardware algorithms directly inside this browser-based Unix shell. See overlapping coordinate decluttering and RAG indices run in real time.
+                </p>
+
+                <div class="terminal-wrapper">
+                    <!-- Window header -->
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="term-btn close"></span>
+                            <span class="term-btn minimize"></span>
+                            <span class="term-btn expand"></span>
+                        </div>
+                        <div class="terminal-title">bash - tanisha@hyderabad:~</div>
+                        <div class="terminal-actions">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                    </div>
+
+                    <!-- Window body -->
+                    <div class="terminal-body" id="terminal-console">
+                        <div class="term-line">Welcome to Tanisha Goyal's interactive terminal, version 1.4.2-release (x86_64-pc-linux-gnu).</div>
+                        <div class="term-line">Type <span class="term-highlight">help</span> to list available commands or click the buttons below.</div>
+                        <div class="term-line">&nbsp;</div>
+                        <div class="terminal-history" id="terminal-history"></div>
+                        <div class="terminal-prompt-line">
+                            <span class="term-prompt">tanisha@hyderabad:~$</span>
+                            <input type="text" id="terminal-input" autocomplete="off" spellcheck="false">
+                        </div>
+                    </div>
+
+                    <!-- Floating quick commands panel -->
+                    <div class="terminal-quick-commands">
+                        <span class="term-label">Quick Commands:</span>
+                        <div class="term-quick-btns">
+                            <button class="term-cmd-btn" data-cmd="help">help</button>
+                            <button class="term-cmd-btn" data-cmd="ls">ls</button>
+                            <button class="term-cmd-btn" data-cmd="whoami">whoami</button>
+                            <button class="term-cmd-btn" data-cmd="run map_declutter">run map_declutter</button>
+                            <button class="term-cmd-btn" data-cmd="run zyro_hr">run zyro_hr</button>
+                            <button class="term-cmd-btn" data-cmd="run railways_detector">run railways_detector</button>
+                            <button class="term-cmd-btn" data-cmd="clear">clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive AI Chatbot Section -->
+        <section id="chatbot-section" class="chatbot-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Interactive Demo</span>
+                    <h2 class="section-title">Test My AI Chatbot Skills</h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <p class="chatbot-section-desc">
+                    Since I build AI agents, I've embedded a customized RAG-inspired chatbot representation here. Ask it about my credentials, projects, or hireability!
+                </p>
+
+                <!-- Embedded Chat Interface -->
+                <div class="chat-interface-wrapper">
+                    <div class="chat-card">
+                        <div class="chat-header">
+                            <div class="chat-avatar-status">
+                                <div class="chat-bot-avatar">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                                <div class="status-info">
+                                    <h4>Tanisha's Portfolio Agent</h4>
+                                    <span class="status-pill"><span class="dot"></span> Online</span>
+                                </div>
+                            </div>
+                            <div class="chat-header-actions">
+                                <button id="clear-chat" title="Clear conversation"><i class="fas fa-redo-alt"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Chat Body -->
+                        <div class="chat-body" id="chat-messages">
+                            <div class="chat-message bot-message">
+                                <div class="message-text">
+                                    Hi there! I am Tanisha's Portfolio Assistant, trained on her skills and project metadata. How can I help you explore her work today?
+                                </div>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+
+                        <!-- Chat Quick Options -->
+                        <div class="chat-quick-options" id="quick-options">
+                            <button class="quick-opt-btn" data-query="projects">Tell me about your projects</button>
+                            <button class="quick-opt-btn" data-query="skills">What is your tech stack?</button>
+                            <button class="quick-opt-btn" data-query="contact">How can I hire you?</button>
+                            <button class="quick-opt-btn" data-query="amul">Tell me about the Amul Animated project</button>
+                        </div>
+
+                        <!-- Chat Input Footer -->
+                        <div class="chat-footer">
+                            <input type="text" id="chat-input" placeholder="Type a message or question..." autocomplete="off">
+                            <button id="send-chat-btn" aria-label="Send Message">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">Tanisha Goyal</a>
+                <p>Building high-end full-stack sites & intelligent AI agents.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Sitemap</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-socials">
+                <h4>Let's Connect</h4>
+                <div class="social-icons">
+                    <a href="https://github.com/goyaltanisha447-pixel" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/tanisha-goyal-0758b034a" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:goyaltanisha447@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tanisha Goyal. Made with <i class="fas fa-heart text-red"></i> for the future of tech.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Project Details Modal -->
+    <div class="modal-backdrop" id="project-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close Modal">&times;</button>
+            <div class="modal-content" id="modal-content-body">
+                <!-- Content will load dynamically from script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast-notification">Copied to clipboard!</div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
